@@ -3,13 +3,9 @@
 
 
 
-
-
 So Far, we got the thunder update.
 
 So im planning to create the buddha update,
-
-
 
 
 

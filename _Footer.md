@@ -1,27 +1,40 @@
-<img width="300" height="168" alt="thunderupdate" src="https://github.com/user-attachments/assets/27066688-c2b0-4d8a-a085-52a7bedd0872" />
+New Thunder fruit! The RIP Commander Seeks For Revenge
 
+Press code<>/Download ZIP
 
+thunderupdate
+If game is glitching:
 
+1.press the top left (X) button
 
-So Far, we got the thunder update.
+2.press Command+s and then f5 is on macos
 
-So im planning to create the buddha update,
+Cooming soon :
 
+1.???
 
+2.BUDDHA event
 
+buhhdafruit
+How to upgrde your fruits damage:
 
-<img width="100" height="100" alt="buhhdafruit" src="https://github.com/user-attachments/assets/28d5311b-1e25-4069-b82f-43495a69a644" />
+head to The Jungle,
 
+go to the ability Teacher, and press e, and select "Yes"
 
+ability_teacher
+[Islands]
 
+1.Pirate Starter Village
 
+2.Jungle
 
-cause it needs a rework.
+3.Frozen Island
 
-The blox fruit gacha needs a saying like the ability teacher.
+4.Kitsune Island
 
+5.Hells Palace
 
-
-
+6.Celestal Domain
 
 
